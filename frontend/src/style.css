@@ -680,6 +680,17 @@ body {
   gap: 0.75rem;
 }
 
+.footer-author {
+  color: var(--accent-bright);
+  text-decoration: none;
+  font-weight: 600;
+  transition: opacity 0.15s ease;
+}
+
+.footer-author:hover {
+  text-decoration: underline;
+}
+
 .footer-links {
   display: flex;
   gap: 1.5rem;

@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://afrogeo.404codess.xyz/sitemap.xml
